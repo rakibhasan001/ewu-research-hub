@@ -69,14 +69,14 @@ use a restricted database account rather than `root`.
 From the project root, start the PHP API:
 
 ```sh
-php -S 127.0.0.1:8000 -t backend
+php -S localhost:8000 -t backend
 ```
 
 On Windows with XAMPP, use the path to its PHP executable if `php` is not on
 your PATH:
 
 ```powershell
-& "C:\xampp\php\php.exe" -S 127.0.0.1:8000 -t backend
+& "C:\xampp\php\php.exe" -S localhost:8000 -t backend
 ```
 
 ### 4. Configure and run the frontend
@@ -84,8 +84,12 @@ your PATH:
 Create `frontend/.env.local` containing:
 
 ```text
-NEXT_PUBLIC_API_BASE_URL=http://127.0.0.1:8000/api
+NEXT_PUBLIC_API_BASE_URL=http://localhost:8000/api
 ```
+
+Use the same hostname (`localhost`) for the frontend and API. Do not mix
+`localhost` and `127.0.0.1`; browsers treat them as different sites, so the
+authentication cookie will not be sent between them.
 
 In a second terminal:
 
