@@ -114,6 +114,13 @@ The seed data provides these local demo accounts. The password for each is
 
 These are public demonstration credentials. Never use them in production.
 
+## Contributors and collaborators
+
+- [rakibhasan001](https://github.com/rakibhasan001) - project maintainer
+- [Kazi Nyeemul Islam Nibir (@KatziNibir)](https://github.com/KatziNibir)
+- [@shanjeda-alam](https://github.com/shanjeda-alam)
+- [@tasfialam](https://github.com/tasfialam)
+
 ## Checks
 
 Run frontend checks from `frontend/`:
