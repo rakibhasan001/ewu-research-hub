@@ -1,0 +1,4 @@
+# Private backend database credentials
+/backend/config/db.local.php
+/backend/.env
+/backend/.env.*

@@ -1,0 +1,44 @@
+
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --brand-navy: #173b70;
+  --border-subtle: #e5e7eb;
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+}
+
+[data-theme="light"] {
+  --color-base-100: #ffffff;
+  --color-base-content: #171717;
+  --color-primary: #173b70;
+  --color-primary-content: #ffffff;
+}
+
+html,
+body {
+  min-height: 100%;
+  background: #ffffff;
+  color: #171717;
+  font-family: var(--font-inter), Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+::selection {
+  background: #dce8f7;
+  color: #173b70;
+}
